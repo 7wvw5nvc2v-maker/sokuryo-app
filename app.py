@@ -469,7 +469,13 @@ grid_return = AgGrid(
 # =========================================================
 # AgGridからデータ取得
 # =========================================================
-returned_data = grid_return.get("data")
+try:
+    returned_data = grid_return.get("data")
+except ValueError as e:
+    if "No objects to concatenate" in str(e):
+        returned_data = input_data.copy()
+    else:
+        raise
 
 if returned_data is not None:
 
