@@ -454,7 +454,7 @@ grid_return = AgGrid(
             "outline": "none !important",
         },
     },
-    height=500,
+    height=max(120, min(500, 45 + len(input_data) * 36)),
     width="100%",
     data_return_mode=DataReturnMode.AS_INPUT,
     update_mode=GridUpdateMode.VALUE_CHANGED,
