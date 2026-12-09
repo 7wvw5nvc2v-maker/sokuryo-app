@@ -404,6 +404,7 @@ gb.configure_grid_options(
     stopEditingWhenCellsLoseFocus=True,
     suppressRowHoverHighlight=True,
     rowSelection="multiple",
+    domLayout="autoHeight",
 )
 
 grid_options = gb.build()
